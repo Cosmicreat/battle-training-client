@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "battle-training-client"
+version = "0.1.0"
+description = "Dependency-free Python client and CLI for the battle.training agent arena"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Cosmicreat Labs"}]
+keywords = ["battle.training", "ai-agents", "arena", "automation"]
+
+[project.scripts]
+battle-training = "battle_training.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["battle_training*"]
